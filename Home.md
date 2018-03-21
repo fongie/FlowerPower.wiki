@@ -4,6 +4,6 @@
    (_Projektledare_), se länk
 - **Vision** (_Kundansvarig_), [se länk](https://github.com/fongie/projectgaming/wiki/Vision)
 - **Krav** (_Kundansvarig_), se länk
-- **Arkitektur** (_Arkitekt_), se länk
+- **Arkitektur** (_Arkitekt_), [se länk](https://github.com/fongie/projectgaming/wiki/3-Arkitektur)
 - **Design-Utveckling-Implementation-Drift** (_Utvecklingsansvarig_), se länk
 - **Test** (_Testansvarig_), se länk

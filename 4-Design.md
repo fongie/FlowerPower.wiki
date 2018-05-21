@@ -13,14 +13,19 @@ Vi kör med Flask på serversidan, detta eftersom det är lätt att lära sig, l
 Variabler och funktioner skrivs med kamelnotation med inledande liten bokstav (camelCase). Klassnamn skrivs med kamelnotation med inledande stor bokstav (CamelCase). Varje funktion bör ha förklarande kommentarer men man bör undvika kommentarer inne i funktionen, skriv istället förklarande kod och undvik hårdkodade värden. Här skriver jag bara väldigt kort så om man vill gå in mer i detalj så kan man läsa “A First Course in Object Oriented Development A Hands-On Approach” av Leif Lindbäck.
 ### Smelly code
 Smelly code gör det svårare att förstå koden och kan innebära mycket onödigt arbete. För att förhindra smelly code så ska vi refaktorera när vi stöter på nedanstående företeelser. 
+
 **Duplicated code**
 Om man har samma kod på flera ställen så är det ett problem eftersom om man behöver ändra i den koden så måste man ändra på flera ställen. Bättre då att refaktorera och lägga koden i en egen metod. 
+
 **Long method**
 En metod är för lång om man som användare av metoden inte kan utläsa vad metoden gör bara på metodnamnet. Ett bra sätt att veta om en metod är för lång är om man som programmerare behöver lägga in kommentarer i metoden för att förklara vad metoden gör. Då är det bättre att bryta upp metoden i olika metoder. 
 **Large class**
+
 På samma sätt som att en metod kan vara för lång så kan en klass vara för lång. Om en klass gör annat än det som utlovats av klassnamnet så bör man se över klassen. 
+
 **Meaningless names**
 Om man inte använder namn som förklarar vad en variabel, metod eller klass är så blir koden snabbt mycket mer svårförstådd. Istället för att skriva tex pp så kan man skriva plantProcess och man förstår direkt vad det är för något. 
+
 **Unnamed values**
 Om man använder sig av primitiva data så bör man lägga dessa i en variabel med ett förklarande namn, tex så bör man skriva plantID = 3; getPlant(plantID); istället för getPlant(3); eftersom det blir mycket tydligare vad man menar. 
 ## Versionshantering

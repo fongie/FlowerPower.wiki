@@ -19,8 +19,8 @@ Om man har samma kod på flera ställen så är det ett problem eftersom om man 
 
 **Long method**
 En metod är för lång om man som användare av metoden inte kan utläsa vad metoden gör bara på metodnamnet. Ett bra sätt att veta om en metod är för lång är om man som programmerare behöver lägga in kommentarer i metoden för att förklara vad metoden gör. Då är det bättre att bryta upp metoden i olika metoder. 
-**Large class**
 
+**Large class**
 På samma sätt som att en metod kan vara för lång så kan en klass vara för lång. Om en klass gör annat än det som utlovats av klassnamnet så bör man se över klassen. 
 
 **Meaningless names**

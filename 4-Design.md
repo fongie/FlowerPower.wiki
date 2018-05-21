@@ -1,3 +1,5 @@
+Samma information kan även hittas i den officiella designplanen [här](https://drive.google.com/open?id=1j2kF-uzvrSwTy6aKUigfDmx2w1GDykRdr73KtrVvpos).
+
 ## Syfte
 Syftet med detta dokument är att sammanfatta hur vi jobbar med koden i vårt projekt så att alla i projektgruppen jobbar på samma sätt och så att projektmedlemmar kan kolla upp saker dom är osäkra på. 
 ## Design/modell

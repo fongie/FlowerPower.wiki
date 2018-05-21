@@ -1,7 +1,7 @@
 ## Syfte
 Syftet med detta dokument är att sammanfatta hur vi jobbar med koden i vårt projekt så att alla i projektgruppen jobbar på samma sätt och så att projektmedlemmar kan kolla upp saker dom är osäkra på. 
 ## Design/modell
-
+![design](https://github.com/fongie/projectgaming/blob/master/wiki/formaldocumentation/design_05_21.png?raw=true)
 ## Språk och framework
 ### Arduino
 På vår arduino har vi kommit fram till att vi ska koda i arduinos egna miljö med arduino-språket eftersom det finns mycket stöd för det och det är lätt att komma igång med. Vi övervägde att koda i C på arduinon men kom fram till att det mest skulle krångla till saker och att dom hasighetsförbättringar man eventuellt skulle få inte var så viktiga för oss i nuläget.

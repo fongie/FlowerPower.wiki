@@ -6,4 +6,4 @@ Här ligger samlat teknisk dokumentation angående de subsystem som ingår i sys
 * **Backend** [Dokument](https://drive.google.com/open?id=1WJRcr6Qmh2DLI8_Ppzi9ACotl21rt4_t) _Ansvarig utvecklare: Nicole Othman_
 * **Arduino** [Dokument](https://drive.google.com/open?id=1Te2tAIvjwZvnjWfWqFjenf-WBUl4Wppc) _Ansvarig utvecklare: Erik Holm_
 * **Externals Controller** [Dokument](https://drive.google.com/open?id=1liQaZPuuyK7X_blLb8AtiFHR4HKhRyu_) _Ansvarig utvecklare: Hampus Pukitis Furhoff_
-* **Frontend** [Dokument](URL) _Ansvarig utvecklare: Namn Namnsson_
+* **Frontend** [Dokument](https://drive.google.com/open?id=1hOq6VCV3qN5AcLHGFUc0cT7uIxTBHUL9) _Ansvarig utvecklare: Kim Säther_

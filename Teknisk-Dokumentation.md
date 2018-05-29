@@ -2,7 +2,7 @@
 
 Här ligger samlat teknisk dokumentation angående de subsystem som ingår i systemet.
 
-* **External Integration** [Dokument](URL) _Ansvarig utvecklare: Max Körlinge_
+* **External Integration** [Dokument](https://drive.google.com/file/d/1uvolysXHROdd8l8fPLFeih0_siq95jMT/view?usp=sharing) _Ansvarig utvecklare: Max Körlinge_
 * **Backend** [Dokument](https://drive.google.com/open?id=1WJRcr6Qmh2DLI8_Ppzi9ACotl21rt4_t) _Ansvarig utvecklare: Nicole Othman_
 * **Titel** [Dokument](URL) _Ansvarig utvecklare: Namn Namnsson_
 * **Titel** [Dokument](URL) _Ansvarig utvecklare: Namn Namnsson_

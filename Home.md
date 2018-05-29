@@ -1,7 +1,7 @@
 # Welcome to the projectgaming wiki!
 
 - **Projektplanering** (projektfaser/iterationer, roller/ansvar/arbetsfördelning, budget ...)              
-   (_Projektledare_), se länk
+   (_Projektledare_), [se länk](https://github.com/fongie/projectgaming/wiki/6-Projektledning)
 - **Vision** (_Kundansvarig_), [se länk](https://github.com/fongie/projectgaming/wiki/1-Vision)
 - **Krav** (_Kundansvarig_), [se länk](https://github.com/fongie/projectgaming/wiki/2.-Krav)
 - **Arkitektur** (_Arkitekt_), [se länk](https://github.com/fongie/projectgaming/wiki/3-Arkitektur)

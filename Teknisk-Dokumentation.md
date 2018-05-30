@@ -7,3 +7,5 @@ Här ligger samlat teknisk dokumentation angående de subsystem som ingår i sys
 * **Arduino** [Dokument](https://drive.google.com/open?id=1Te2tAIvjwZvnjWfWqFjenf-WBUl4Wppc) _Ansvarig utvecklare: Erik Holm_
 * **Externals Controller** [Dokument](https://drive.google.com/open?id=1liQaZPuuyK7X_blLb8AtiFHR4HKhRyu_) _Ansvarig utvecklare: Hampus Pukitis Furhoff_
 * **Frontend** [Dokument](https://drive.google.com/open?id=1hOq6VCV3qN5AcLHGFUc0cT7uIxTBHUL9) _Ansvarig utvecklare: Kim Säther_
+
+Om länkarna skulle dö, så finns alla dokument som PDFer även i detta repository under *wiki/technicaldocumentation*.
